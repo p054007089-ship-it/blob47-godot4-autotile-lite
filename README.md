@@ -11,6 +11,14 @@ A tiny, zero-dependency Python toolkit for **47-tile minimal blob autotiling** i
 
 All pixels are deterministic integer geometry. **No generative AI art.**
 
+<p align="center">
+  <a href="https://p054007089.itch.io/blob47-godot4-autotile-studio" target="_blank" rel="noopener">
+    <img src="https://img.itch.zone/aW1nLzM1MDA4MDAzLmdpZg==/original/hfAFbH.gif" alt="47-Tile Blob Autotile Studio live preview" width="630" />
+  </a>
+  <br />
+  <strong><a href="https://p054007089.itch.io/blob47-godot4-autotile-studio" target="_blank" rel="noopener">&#9654; Paint Live in the Free Browser Studio on itch.io</a></strong>
+</p>
+
 ## Why 47 and not 256?
 
 An 8-neighbour tile mask has `2^8 = 256` combinations. A diagonal neighbour only changes the silhouette when **both** adjacent side

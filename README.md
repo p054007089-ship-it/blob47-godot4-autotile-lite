@@ -53,7 +53,7 @@ look up its index in that list.
 
 ## Lite vs Pro
 
-| Capability | Lite (this repo) | [Blob47 Autotile Studio Pro ($3.99 with code `LAUNCH`, regular $5.99)](https://hocheung5.gumroad.com/l/blob47-godot4-autotile-studio/LAUNCH) |
+| Capability | Lite (this repo) | [Blob47 Autotile Studio Pro ($3.99 on itch.io)](https://p054007089.itch.io/blob47-godot4-autotile-studio) |
 | :--- | :---: | :---: |
 | 1 free CC0 theme (16 and 32 px), bitmask table, sheet verifier | Included | Included |
 | 10 CC0 themes x 47 tiles in 16 and 32 px | - | Included |
